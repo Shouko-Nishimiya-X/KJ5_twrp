@@ -1,5 +1,5 @@
 # ============================================================
-# BoardConfig.mk — TECNO Spark 20 (KJ5 / MT6768)
+# BoardConfig.mk â€” TECNO Spark 20 (KJ5 / MT6768)
 #
 # This file includes the MT6768 Common Tree and only defines
 # device-specific values for the KJ5 (TECNO Spark 20).
@@ -38,9 +38,18 @@ BOARD_USES_VENDOR_BOOTIMAGE := true
 TW_LOAD_VENDOR_MODULES := "mediatek-drm.ko mtk_panel_ext.ko pwm-mtk-disp.ko leds-mtk-disp.ko tran_drm_panel_i2c.ko"
 
 # Additional FBE flags for KJ5
-TW_INCLUDE_FBE_METADATA_DECRYPT := true
-TW_PREPARE_DATA_MEDIA_EARLY := true
-TW_REQUIRE_FBE := true
 
 # Device version
 TW_DEVICE_VERSION := Spark 20 (KJ5)
+
+# Crypto & FBE v2 (stock TECNO Spark 20 KJ5-H6931ABCDEFGHI-T-OP-250908V2083)
+BOARD_USES_METADATA_PARTITION := true
+TW_INCLUDE_CRYPTO := true
+TW_INCLUDE_CRYPTO_FBE := true
+TW_INCLUDE_FBE_METADATA_DECRYPT := true
+TW_USE_FSCRYPT_POLICY := 2
+TW_PREPARE_DATA_MEDIA_EARLY := true
+PLATFORM_VERSION := 13
+PLATFORM_VERSION_LAST_STABLE := $(PLATFORM_VERSION)
+PLATFORM_SECURITY_PATCH := 2025-10-01
+VENDOR_SECURITY_PATCH := 2025-04-05

@@ -1,5 +1,5 @@
 # ============================================================
-# device.mk — TECNO Spark 20 (KJ5 / MT6768)
+# device.mk â€” TECNO Spark 20 (KJ5 / MT6768)
 #
 # Inherits the MT6768 Common Tree and defines only
 # device-specific additions for KJ5.
@@ -19,8 +19,6 @@ PRODUCT_PACKAGES += \
 
 # Keystore
 PRODUCT_PACKAGES += \
-    keystore \
-    keystore_auth
 
 # AOSP HIDL HAL interfaces (built from source)
 PRODUCT_PACKAGES += \
